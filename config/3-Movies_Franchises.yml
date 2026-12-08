@@ -82,8 +82,11 @@ collections:
     template: { name: Franchise }
     summary: Alien is a 1979 science fiction horror film directed by Ridley Scott and written by Dan O'Bannon. Based on a story by O'Bannon and Ronald Shusett, it follows the crew of the commercial space tug Nostromo who encounter the eponymous Alien, a deadly and aggressive extraterrestrial set loose on the ship.
     file_poster: config/posters/Alien..jpg
-    trakt_list: https://trakt.tv/users/barffy194/lists/aliens?sort=released,asc
-
+    tmdb_collection:
+      - 8091
+      - 115762
+    plex_search:
+      all: {'title': 'prometheus'}
   Ace Ventura:
     template: { name: Franchise }
     summary: The Ace Ventura franchise, originally created by Jack Bernstein, consists of American detective-comedies, with two theatrical films, one made-for-television film, and one animated television series.
@@ -202,8 +205,6 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/The Apu Trilogy.png
     summary: The Apu is a trilogy consisting of three Bengali films directed by Satyajit Ray Pather Panchali (Song of the Little Road), Aparajito (The Unvanquished) and Apur Sansar (The World of Apu). The films completed 1955-1959 were based on two Bengali novels written by Bibhutibhushan Bandopadhyay Pather Panchali (1929) and Aparajito (1932). They are frequently listed among the greatest films of all time and are often cited as the greatest films in the history of Indian cinema. The original music for the films was composed by Ravi Shankar.
-    trakt_list: https://trakt.tv/lists/official/the-apu-trilogy?sort=rank,asc
-
   Arthur and the Invisibles:
     template: { name: Franchise }
     file_poster: config/posters/Arthur and the Invisibles.png
@@ -874,10 +875,8 @@ collections:
     template: { name: Franchise }
     summary: Evil Dead is an American horror film franchise created by Sam Raimi consisting of four feature films and a television series. The series revolves around the Necronomicon Ex-Mortis, an ancient Sumerian text which wreaks havoc upon a group of cabin inhabitants in a wooded area in Tennessee (later confirmed to be Elk Rapids in Michigan).
     file_poster: config/posters/Evil Dead.jpeg
-    trakt_list:
-      - https://trakt.tv/users/behead974/lists/evil-dead?sort=rank,asc
-      - https://trakt.tv/users/strangerer/lists/evil-dead?sort=rank,asc
-
+    plex_search:
+      all: {'title': 'evil dead'}
   Elite Squad:
     template: { name: Franchise }
     summary: Elite Squad is a 2007 Brazilian crime film directed by José Padilha. The film is a semi-fictional account of the Batalhão de Operações Policiais Especiais (BOPE), the Special Police Operations Battalion of the Rio de Janeiro Military Police, analogous to the American SWAT teams.
@@ -1083,8 +1082,8 @@ collections:
     template: { name: Franchise }
     summary: G.I. Joe is a military science fiction action film series, based on Hasbro's G.I. Joe toy, comic, and media franchises. Development for the first film began in 2003, but when the United States launched the invasion of Iraq in March 2003, Hasbro suggested adapting the Transformers instead. In 2009, the first film was released.
     file_poster: config/posters/G.I. Joe.jpg
-    trakt_list: https://trakt.tv/users/yoru14/lists/g-i-joe?sort=rank,asc
-
+    plex_search:
+      all: {'title': 'g.i. joe'}
   Ghostbusters:
     template: { name: Franchise }
     summary: The Ghostbusters franchise, consists of American supernatural horror-comedies, based on an original concept created by Dan Aykroyd and Harold Ramis in 1984. The plot ostensibly centers around a group of eccentric New York City scientists who investigate, encounter, and capture ghosts, paranormal manifestations, demigods and demons. The franchise expanded with licensed action figures, books, comic books, video games, television series, theme park attractions, and other original Ghostbusters-themed products.
@@ -1650,8 +1649,7 @@ collections:
     template: { name: Franchise }
     summary: The Living Dead is a series of six zombie horror films created by George A. Romero beginning with the 1968 film Night of the Living Dead directed by Romero and co-written with John A. Russo. The franchise predominantly centers on different groups of people attempting to survive during the outbreak and evolution of a zombie apocalypse.
     file_poster: config/posters/Living Dead.jpg
-    trakt_list: https://trakt.tv/users/grendelcrusher/lists/franchise-living-dead?sort=released,desc
-
+    letterboxd_list: https://letterboxd.com/fantic/list/living-dead/
   Love Comes Softly:
     template: { name: Franchise }
     file_poster: config/posters/Love Comes Softly.png
@@ -2441,8 +2439,11 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Scooby-Doo! Live-Action.png
     summary: Scooby-Doo is a 2002 American fantasy adventure-comedy film series based on the long-running animated franchise of the same name. The first installment in the Scooby-Doo live-action film series, the film was directed by Raja Gosnell from a screenplay by James Gunn, and stars Freddie Prinze Jr., Sarah Michelle Gellar, Matthew Lillard, Linda Cardellini and Rowan Atkinson.
-    trakt_list: https://trakt.tv/users/rholman99/lists/scooby-doo-live-action?sort=released,asc
-
+    tmdb_collection:
+      - 633815
+      - 86860
+    plex_search:
+      all: {'title': 'daphne & velma'}
   The Scorpion King:
     template: { name: Franchise }
     summary: The Scorpion King is an American action-adventure fantasy film series. The events of The Scorpion King take place 5,000 years before the events of The Mummy and The Mummy Returns, revealing the origins of Mathayus and his rise to power as the legendary hero, the Scorpion King.
@@ -2729,8 +2730,8 @@ collections:
     template: { name: Franchise }
     summary: The Texas Chainsaw Massacre is an American horror franchise consisting of eight slasher films. The franchise focuses on serial killer Leatherface and his psychotic family, who terrorize unsuspecting visitors to their territories in the desolate Texas countryside, typically killing and cannibalizing them.
     file_poster: config/posters/The Texas Chainsaw Massacre.jpg
-    trakt_list: https://trakt.tv/users/ximphrambugle/lists/texas-chainsaw-massacre?sort=rank,asc
-
+    plex_search:
+      any: {'title': ['leatherface', 'texas chainsaw']}
   Three Colours Trilogy:
     template: { name: Franchise }
     summary: The Three Colours trilogy is the collective title of three films directed by Krzysztof Kieślowski, two made in French and one primarily in Polish Three Colours Blue (1993), Three Colours White (1994), and Three Colours Red (1994).
@@ -2894,8 +2895,8 @@ collections:
     template: { name: Franchise }
     summary: Transformers is a series of American science fiction action films based on the Transformers franchise which began in the 1980s.
     file_poster: config/posters/Transformers.png
-    trakt_list: https://trakt.tv/users/strangerer/lists/transformers?sort=rank,asc
-
+    plex_search:
+      any: {'title': ['transformers', 'bumblebee']}
   The Transporter:
     template: { name: Franchise }
     summary: Transporter is an English-language French action film franchise, comprising four films released between 2002 and 2015, and a television series. Jason Statham plays Frank Martin in the first three movies, a professional freelance courier driver for hire.
@@ -2914,8 +2915,10 @@ collections:
     template: { name: Franchise }
     summary: The Unbreakable trilogy, also known as the Eastrail 177 Trilogy, is an American superhero thriller and psychological horror film series. The series has been noted for its differences to more traditional superhero movies, with Shyamalan's work referred to as the first auteur shared superhero universe.
     file_poster: config/posters/Unbreakable.png
-    trakt_list: https://trakt.tv/users/grelipe/lists/unbreakable?sort=released,desc
-
+    tmdb_movie:
+      - 450465
+      - 381288
+      - 9741
   Universal Soldier:
     template: { name: Franchise }
     file_poster: config/posters/Universal Soldier.png
@@ -2989,8 +2992,10 @@ collections:
     template: { name: Franchise }
     summary: The Vengeance Trilogy is a series of three films, Each deals with the themes of revenge, violence, and salvation.
     file_poster: config/posters/Vengeance.png
-    trakt_list: https://trakt.tv/users/dinkysniff/lists/collection-the-vengeance-trilogy?sort=released,desc
-
+    tmdb_movie:
+      - 4550
+      - 670
+      - 4689
   The Visitors:
     template: { name: Franchise }
     summary: The franchise consists of several movies that blend historical and comedic elements.
@@ -3084,8 +3089,7 @@ collections:
     template: { name: Franchise }
     summary: A superhero film series about a team of mutant superheroes based on the Marvel Comics superheroes of the same name.
     file_poster: config/posters/X-Men.jpeg
-    trakt_list: https://trakt.tv/users/negricaroll/lists/xmen?sort=released,desc
-
+    letterboxd_list: https://letterboxd.com/fantic/list/x-men/
   xXx:
     template: { name: Franchise }
     summary: xXx is a 2002 American action film directed by Rob Cohen, produced by Neal H. Moritz and written by Rich Wilkes. The first installment in the XXX film series, the film stars Vin Diesel as Xander Cage, a thrill-seeking extreme sports enthusiast, stuntman and rebellious athlete-turned reluctant spy for the National Security Agency.
@@ -3131,7 +3135,9 @@ collections:
   Batman Universe:
     template: { name: Franchise }
     summary: Batman is a 1989 American superhero film based on the DC Comics character. The film stars Jack Nicholson as the Joker and Michael Keaton as Bruce Wayne / Batman. The film takes place early in the title character's war on crime, and depicts a battle with the Joker.
-    trakt_list: https://trakt.tv/users/maxtrontv/lists/batman-movies?sort=released,desc
+    letterboxd_list: https://letterboxd.com/annyanatasha/list/batman/
+    plex_search:
+      any: {'title': ['batman', 'dark knight']}
     file_poster: config/posters/Batman Universe.png
     plex_search:
       any:
@@ -3143,63 +3149,52 @@ collections:
     template: { name: Franchise }
     summary: A of all Conjuring Universe movies.
     file_poster: config/posters/Conjuring Universe.png
-    trakt_list:
-      - https://trakt.tv/users/haiderales/lists/conjuring-universe?sort=rank,asc
-      - https://trakt.tv/users/ximphrambugle/lists/conjuring-universe?sort=rank,asc
-
+    letterboxd_list: https://letterboxd.com/kaminaari/list/conjuring-universe/
+    plex_search:
+      all: {'title': 'the conjuring'}
   DC Animated Universe:
     template: { name: Franchise }
     summary: A of all DC Animated Universe movies.
     file_poster: config/posters/DC Animated Universe.jpg
-    trakt_list:
-      - https://trakt.tv/users/grendelcrusher/lists/filmography-dc-animated-movies?sort=rank,asc
-      - https://trakt.tv/users/santhoshpsk/lists/dc-animated-movies?sort=released,asc
-      - https://trakt.tv/users/caspian024/lists/dc-animated-movies?sort=released,asc
-      - https://trakt.tv/users/donxy/lists/dc-animated-movie-universe?sort=rank,asc
-      - https://trakt.tv/users/jinzulen/lists/dc-animated?sort=released,asc
-
+    letterboxd_list:
+      - https://letterboxd.com/joshuabbrown/list/dc-animated-universe/
+      - https://letterboxd.com/erdincmaximoff/list/dc-animated-universe/
+      - https://letterboxd.com/wattsjacoba/list/dc-animated-universe/
   DC Extended Universe:
     template: { name: Franchise }
     summary: A of all DC Extended Universe movies.
     file_poster: config/posters/DC Extended Universe.png
-    trakt_list: https://trakt.tv/users/donxy/lists/dc-extended-universe?sort=rank,asc
-
+    letterboxd_list: https://letterboxd.com/grey_the_dot/list/dc-extended-universe/
   Hercule Poirot:
     template: { name: Franchise }
     summary: Hercule Poirot is a fictional Belgian detective created by British writer Agatha Christie. Poirot is one of Christie's most famous and long-running characters, appearing in 33 novels, two plays (Black Coffee and Alibi), and more than 50 short stories published between 1920 and 1975.
     file_poster: config/posters/Hercule Poirot.png
     tmdb_collection: 735384
-    trakt_list:
-      - https://trakt.tv/users/grelipe/lists/hercule-poirot?sort=released,desc
-      - https://trakt.tv/users/jes-wan/lists/agatha-christie-s-hercule-poirot?sort=released,desc
-
+    letterboxd_list:
+      - https://letterboxd.com/hotsake/list/hercule-poirot/
+      - https://letterboxd.com/lars493/list/hercule-poirot/
   James Bond:
     template: { name: Franchise }
     summary: A of all James Bond 007 movies.
     file_poster: config/posters/James Bond.jpg
-    trakt_list: https://trakt.tv/users/any/lists/james-bond?sort=rank,asc
-
+    letterboxd_list: https://letterboxd.com/fantic/list/james-bond/
   Marvel Cinematic Universe:
     template: { name: Franchise }
     summary: A of all Marvel Cinmatic Universe movies.
     file_poster: config/posters/Marvel Cinematic Universe.jpeg
-    trakt_list: https://trakt.tv/users/draackje/lists/marvel-cinematic-universe?sort=released,desc
-
+    letterboxd_list: https://letterboxd.com/seriouspain/list/marvel-cinematic-universe/
   MonsterVerse:
     template: { name: Franchise }
     summary: The MonsterVerse is an American multimedia franchise and shared fictional universe featuring Godzilla, King Kong, and other Toho monster characters. The franchise is produced by Legendary Entertainment and co-produced and distributed by Warner Bros. Pictures.
     file_poster: config/posters/MonsterVerse.jpg
-    trakt_list:
-      - https://trakt.tv/users/rzepkowski/lists/monsterverse-movies?sort=rank,asc
-      - https://trakt.tv/users/genx777/lists/monsterverse?sort=rank,asc
-      - https://trakt.tv/users/tropicsbear/lists/monsterverse?sort=rank,asc
-
+    letterboxd_list:
+      - https://letterboxd.com/blexinfinity/list/monsterverse/
+      - https://letterboxd.com/fantic/list/monsterverse/
   Monty Python:
     template: { name: Franchise }
     summary: All Monty Python movies.
     file_poster: config/posters/Monty Python.png
-    trakt_list: https://trakt.tv/users/gobberwart/lists/monty-python?sort=title,asc
-
+    letterboxd_list: https://letterboxd.com/pattydantes/list/monty-python/
   Spider-Man Universe:
     template: { name: Franchise }
     summary: A superhero film series based on the Marvel Comics character Spider-Man. The series is centered on Peter Parker, an academically gifted but socially inept freelance photographer who gets bitten by a genetically modified spider and gains spider-like abilities, all of which he uses to fight crime as a spider-masked vigilante learning for himself that great power comes with great responsibility.
@@ -3212,7 +3207,9 @@ collections:
     template: { name: Franchise }
     summary: A superhero film series based on the Marvel Comics character Spider-Man. The series is centered on Peter Parker, an academically gifted but socially inept freelance photographer who gets bitten by a genetically modified spider and gains spider-like abilities, all of which he uses to fight crime as a spider-masked vigilante learning for himself that great power comes with great responsibility.
     file_poster: config/posters/Superman Universe.png
-    trakt_list: https://trakt.tv/users/maxtrontv/lists/superman-movies?sort=released,desc
+    letterboxd_list: https://letterboxd.com/bogdansth/list/ranked-superman-universe/
+    plex_search:
+      all: {'title': 'superman', 'genre.not': 'animation'}
     plex_search:
       all:
         title: superman

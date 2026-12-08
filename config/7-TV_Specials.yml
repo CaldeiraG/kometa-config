@@ -95,8 +95,7 @@ collections:
     summary: Family Friendly recognizes outstanding entertainment with an official seal for quality and impact. Age Approved Selections include age-appropriate media with the potential to spark family conversations.
     file_poster: config/posters/Family Friendly.png
     visible_shared: monthly(10)
-    trakt_list: https://trakt.tv/users/k0meta/lists/common-sense-selection-shows
-
+    mdblist_list: https://mdblist.com/lists/k0meta/cssfamiliesshows
   Favored: # Fetched information from Tautulli
     template: { name: Special Smart Other }
     tautulli_popular:
@@ -115,10 +114,7 @@ collections:
     template: { name: Special Other }
     summary: The lengthiest shows on Plex.
     file_poster: config/posters/Longest.png
-    trakt_list:
-      - https://trakt.tv/users/andrewh4352/lists/top-shows-long-running?sort=rank,asc
-      - https://trakt.tv/users/copeland1994/lists/all-time-series-rankings-long-running-shows-only?sort=rank,asc
-
+    mdblist_list: https://mdblist.com/lists/andrewh4352/top-shows-long-running
   Novidades: # Released within last 2 months
     template: { name: Special Smart }
     file_poster: config/posters/Newly Released.png

@@ -43,8 +43,7 @@ collections:
     visible_shared:
       - monthly(4)
       - monthly(9)
-    trakt_list: https://trakt.tv/users/justin/lists/imdb-top-rated-tv-shows?sort=rank,asc
-
+    mdblist_list: https://mdblist.com/lists/solo_streaming/imdb-top-250-shows
   Metacritic - Imperdível: # Metacritic specific chart lists
     template: { name: TV }
     visible_shared:
@@ -52,8 +51,9 @@ collections:
       - monthly(31)
     summary: Metacritic labels a show as "Must-See" when it achieves a Metascore of 81 or higher and has been reviewed by a minimum of 15 professional critics.
     file_poster: config/posters/Metacritic Must See.png
-    trakt_list: https://trakt.tv/users/k0meta/lists/metacritic-must-see-shows
-
+    mdblist_list:
+      url: https://mdblist.com/lists/k0meta/metacriticmustseeshows
+      limit: 200
   Popular: # Popular list from Trakt and TMDb
     template: { name: TV }
     tmdb_popular: 150
@@ -64,14 +64,11 @@ collections:
       - monthly(22)
       - monthly(7)
       - monthly(8)
-    trakt_chart:
-      chart: popular
-      limit: 40
+    mdblist_list: https://mdblist.com/lists/k0meta/trakt-popular
     visible_library: true
     file_poster: config/posters/Popular.png
     summary: Popular shows on IMDb, Trakt and TMDb over the past few months.
-    trakt_list: https://trakt.tv/users/justin/lists/imdb-popular-tv-shows?sort=rank,asc
-
+    mdblist_list: https://mdblist.com/lists/k0meta/trakt-popular
   RT - Certified Fresh: # Rotten Tomatoes specific chart lists
     template: { name: TV }
     limit: 150
@@ -80,8 +77,9 @@ collections:
       - monthly(6)
     summary: Certified fresh A special distinction awarded to the best reviewed TV Shows.
     file_poster: config/posters/Rotten Tomatoes Certified Fresh.png
-    trakt_list: https://trakt.tv/users/k0meta/lists/certified-fresh-shows
-
+    mdblist_list:
+      url: https://mdblist.com/lists/k0meta/certifiedfreshshows
+      limit: 200
   TMDb - On the Air: # TMDb specific chart lists
     template: { name: TV Release }
     tmdb_on_the_air: 80
@@ -103,17 +101,14 @@ collections:
       - monthly(15)
     file_poster: config/posters/Top Rated.png
     summary: Top Rated Shows on Trakt and TMDb.
-    trakt_list:
-      - https://trakt.tv/users/diimaan/lists/top-rated-tv-shows?sort=rank,asc
-      - https://trakt.tv/users/paddy880/lists/top-rated-tv?sort=rank,asc
-      - https://trakt.tv/users/saltydude/lists/top-rated-tv-shows?sort=rank,asc
-
+    mdblist_list:
+      url: https://mdblist.com/lists/trixxit/top-rated-shows
+      limit: 200
   Trakt - Mais Assistidos (Sempre): # Trakt specific chart lists
     template: { name: TV }
-    trakt_chart:
-      chart: watched
+    mdblist_list:
+      url: https://mdblist.com/lists/wheelerx/trakt-most-watched-shows
       limit: 220
-      time_period: all
     file_poster: config/posters/Trakt Most Watched All-Time.png
     visible_shared:
       - monthly(28)
@@ -122,27 +117,27 @@ collections:
 
   Trakt - Mais Assistidos (Anual):
     template: { name: TV }
-    trakt_chart:
-      chart: watched
+    mdblist_list:
+      url: https://mdblist.com/lists/nadnerb98/most-watched-yearly-tv
       limit: 60
-      time_period: yearly
     file_poster: config/posters/Trakt Most Watched Yearly.png
     summary: Most watched shows across the internet this year.
     visible_shared: monthly(23)
 
   Trakt - Most Watched (Monthly):
     template: { name: TV }
-    trakt_chart:
-      chart: watched
+    mdblist_list:
+      url: https://mdblist.com/lists/meskarro/trakt-trending-tv-shows
       limit: 60
-      time_period: monthly
     file_poster: config/posters/Trakt Most Watched Monthly.png
     summary: Most watched shows across the internet this month.
     visible_shared: monthly(14)
 
   Trakt - Recomendados:
     template: { name: TV }
-    trakt_recommendations: 30
+    mdblist_list:
+      url: https://mdblist.com/lists/billryan/trakt-recommended-tv
+      limit: 30
     sort_title: ++_Trakt - Recommended
     summary: Shows recommended by trakt API.
     file_poster: config/posters/Trakt Recommended.png
@@ -153,9 +148,7 @@ collections:
   Trending: # Trending list from Trakt and TMDb
     template: { name: TV Release }
     tmdb_trending_weekly: 30
-    trakt_chart:
-      chart: trending
-      limit: 30
+    mdblist_list: https://mdblist.com/lists/meskarro/trakt-trending-tv-shows
     sort_title: +_ZTrending
     visible_shared:
       - monthly(26)

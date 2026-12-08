@@ -32,10 +32,7 @@ collections:
       - monthly(4)
       - monthly(6)
     file_poster: config/posters/1001+ Movies You Must See Before You Die.png
-    trakt_list:
-      - https://trakt.tv/users/captainnapalm/lists/1001-greatest-movies-of-all-time?sort=rank,asc
-      - https://trakt.tv/users/athwilson/lists/1001-movies?sort=released,desc
-
+    mdblist_list: https://mdblist.com/lists/treb118/1001-movies-you-must-see-before-you-die
   2160p:
     template: { name: Special }
     summary: A collection of movies in 4K.
@@ -57,8 +54,7 @@ collections:
     summary: Family Friendly recognizes outstanding entertainment with an official seal for quality and impact. Age Approved Selections include age-appropriate media with the potential to spark family conversations.
     visible_shared: monthly(25)
     file_poster: config/posters/Family Friendly.png
-    trakt_list: https://trakt.tv/users/k0meta/lists/common-sense-selection-movies
-
+    mdblist_list: https://mdblist.com/lists/k0meta/cssfamiliesmovies
   Favored: # Fetched information from Tautulli
     template: { name: Special Smart Other }
     tautulli_popular:
