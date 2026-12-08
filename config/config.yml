@@ -47,20 +47,20 @@ libraries:
       - file: config/4-Music.yml
       - file: config/4-Music_Genres.yml
       - file: config/4-Music_Separators.yml
-  Remux:
-    collection_files:
-      - file: config/5-Remux.yml
-    overlay_files:
-      - file: config/5.1-Remux_Overlays.yml
-      - file: config/5.1-Remux_Overlays_Audio.yml
-      - file: config/5.1-Remux_Overlays_Rating.yml
-      - file: config/5.1-Remux_Overlays_Top.yml
+  # Remux: # disabled - no 'Remux' library exists in Plex (remux files live in Movies)
+  # collection_files:
+  #   - file: config/5-Remux.yml
+  # overlay_files:
+  #   - file: config/5.1-Remux_Overlays.yml
+  #   - file: config/5.1-Remux_Overlays_Audio.yml
+  #   - file: config/5.1-Remux_Overlays_Rating.yml
+  #   - file: config/5.1-Remux_Overlays_Top.yml
   # Soundtracks:
   # collection_files:
   # - file: config/6-Soundtracks.yml
   # - file: config/6-Soundtracks_Genres.yml
   # - file: config/6-Soundtracks_Separators.yml
-  TV:
+  TV Shows:
     collection_files:
       - file: config/7-TV.yml
       - file: config/7-TV_Awards.yml
