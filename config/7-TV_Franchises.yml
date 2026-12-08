@@ -16,11 +16,6 @@ collections:
     file_poster: config/posters/Avatar Universe.png
     plex_search:
       any: {'title': ['avatar', 'korra']}
-    plex_search:
-      any:
-        title:
-          - avatar
-          - korra
 
   Criminal:
     template: { name: Franchise }
@@ -48,21 +43,6 @@ collections:
       - https://mdblist.com/lists/jarvis-14749120/dc-animated-tv-shows
     plex_search:
       any: {'title': ['fantastic four', 'dc', 'static shock', 'superman', 'teen titans', 'swamp thing', 'young justice', 'justice league', 'harley quinn', 'aquaman', 'batman', 'joker']}
-    plex_search:
-      any:
-        title:
-          - fantastic four
-          - dc
-          - static shock
-          - superman
-          - teen titans
-          - swamp thing
-          - young justice
-          - justice league
-          - harley quinn
-          - aquaman
-          - batman
-          - joker
 
   Game of Thrones:
     template: { name: Franchise }
@@ -70,12 +50,6 @@ collections:
     file_poster: config/posters/Game of Thrones.png
     plex_search:
       any: {'title': ['game of thrones', 'house of the dragon', 'a knight of the seven kingdoms']}
-    plex_search:
-      any:
-        title:
-          - game of thrones
-          - house of the dragon
-          - the hedge knight
 
   He-Man and She-Ra:
     template: { name: Franchise }
@@ -97,8 +71,6 @@ collections:
       - https://mdblist.com/lists/linvo/marvel-new-series
       - https://mdblist.com/lists/jarvis-14749120/marvel-animated-tv-shows
     plex_search:
-      any: {'studio': 'Marvel', 'title': ['wolverine', 'spider-man', 'incredible hulk', 'x-men', 'iron man', 'thor & loki', 'fantastic four', "marvel's"]}
-    plex_search:
       any:
         studio: Marvel
         title:
@@ -119,8 +91,6 @@ collections:
       - https://mdblist.com/lists/stealthgyro/marvel-cinematic-universe-mcu
       - https://mdblist.com/lists/linvo/marvel-new-series
       - https://mdblist.com/lists/jarvis-14749120/marvel-animated-tv-shows
-    plex_search:
-      any: {'studio': 'Marvel', 'title': ['wolverine', 'spider-man', 'incredible hulk', 'x-men', 'iron man', 'thor & loki', 'fantastic four', "marvel's"]}
     plex_search:
       all:
         studio: Marvel Studios
@@ -220,11 +190,6 @@ collections:
       - https://mdblist.com/lists/docdrich/star-wars-shows
     plex_search:
       any: {'title': ['bad batch', 'star wars']}
-    plex_search:
-      any:
-        title:
-          - bad batch
-          - star wars
 
   Teenage Mutant Ninja Turtles:
     template: { name: Franchise }

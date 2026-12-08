@@ -1120,9 +1120,6 @@ collections:
     letterboxd_list: https://letterboxd.com/antoniefish/list/china/
     plex_search:
       any: {'audio_language': 'zh'}
-    plex_search:
-      any:
-        audio_language: zh
 
   France:
     template: { name: Subgenre False }
@@ -1132,9 +1129,6 @@ collections:
     letterboxd_list: https://letterboxd.com/screeningnotes/list/france/
     plex_search:
       any: {'audio_language': 'fr'}
-    plex_search:
-      any:
-        audio_language: fr
 
   Germany:
     template: { name: Subgenre False }
@@ -1168,9 +1162,6 @@ collections:
     letterboxd_list: https://letterboxd.com/purecinema1/list/japan/
     plex_search:
       any: {'audio_language': 'ja'}
-    plex_search:
-      any:
-        audio_language: ja
 
   South Korea:
     template: { name: Subgenre False }
@@ -1180,9 +1171,6 @@ collections:
     letterboxd_list: https://letterboxd.com/mrjago/list/south-korea/
     plex_search:
       any: {'audio_language': 'ko'}
-    plex_search:
-      any:
-        audio_language: ko
 
   Sweden:
     template: { name: Subgenre False }

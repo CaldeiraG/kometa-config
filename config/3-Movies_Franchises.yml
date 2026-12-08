@@ -3139,11 +3139,6 @@ collections:
     plex_search:
       any: {'title': ['batman', 'dark knight']}
     file_poster: config/posters/Batman Universe.png
-    plex_search:
-      any:
-        title:
-          - batman
-          - dark knight
 
   Conjuring Universe:
     template: { name: Franchise }
@@ -3208,8 +3203,6 @@ collections:
     summary: A superhero film series based on the Marvel Comics character Spider-Man. The series is centered on Peter Parker, an academically gifted but socially inept freelance photographer who gets bitten by a genetically modified spider and gains spider-like abilities, all of which he uses to fight crime as a spider-masked vigilante learning for himself that great power comes with great responsibility.
     file_poster: config/posters/Superman Universe.png
     letterboxd_list: https://letterboxd.com/bogdansth/list/ranked-superman-universe/
-    plex_search:
-      all: {'title': 'superman', 'genre.not': 'animation'}
     plex_search:
       all:
         title: superman
