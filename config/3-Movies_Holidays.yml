@@ -29,17 +29,15 @@ collections:
     letterboxd_list:
       - https://letterboxd.com/shyann_thomas/list/easter/
       - https://letterboxd.com/gabyanahisoto/list/easter/
-#   25 de Abril 🌹:
-#     template: { name: Holiday }
-#     visible_home: range(04/24-04/26)
-#     visible_shared: range(04/24-04/26)
-#     summary: Liberdade!
-#     file_poster: config/posters/25thApril.png
-#     trakt_list:
-#       - https://trakt.tv/users/caldeirag/lists/25-de-abril?sort=rank,asc
+  25 de Abril 🌹:
+    template: { name: Holiday }
+    visible_home: range(04/24-04/26)
+    visible_shared: range(04/24-04/26)
+    summary: Liberdade!
+    file_poster: config/posters/25thApril.png
+    mdblist_list: https://mdblist.com/lists/caldeiragg/25-de-abril
+    collection_order: custom
 
-
-# TODO: trakt lists removed - no direct replacement exists. Re-add with an mdblist/letterboxd list.
   Dia do Pai 👨‍👦:
     template: { name: Holiday }
     visible_home: range(03/14-03/23)
