@@ -1,4 +1,4 @@
-# Change the library names below to your exact(!) plex library names.
+# Change the library names below to match your Plex library names.
 libraries:
 #  Anime:
 #    remove_overlays: false
@@ -26,7 +26,7 @@ libraries:
       - file: config/3-Movies_Awards.yml
       - file: config/3-Movies_Franchises.yml
       - file: config/3-Movies_Genres.yml
-      - file: config/3-Movies_Holidays
+      - file: config/3-Movies_Holidays.yml
       - file: config/3-Movies_People.yml
       - file: config/3-Movies_Separators.yml
       - file: config/3-Movies_Specials.yml
@@ -38,8 +38,8 @@ libraries:
         configured: false
         managed: true
     overlay_files:
-      - file: config/3.1-Movies_Overlays_4K.yml
       - file: config/3.1-Movies_Overlays_Rating.yml
+      - file: config/3.1-Movies_Overlays_Resolution.yml
       # - file: config/3.1-Movies_Overlays_Subtitle.yml
       - file: config/3.1-Movies_Overlays_Top.yml
   Music:
@@ -76,9 +76,9 @@ libraries:
         configured: false
         managed: true
     overlay_files:
-      - file: config/7.1-TV_Overlays_4K.yml
       - file: config/7.1-TV_Overlays_Canceled.yml
       - file: config/7.1-TV_Overlays_Rating.yml
+      - file: config/7.1-TV_Overlays_Resolution.yml
       - file: config/7.1-TV_Overlays_Top.yml
   #Videos:
   #collection_files:
@@ -186,18 +186,6 @@ sonarr: # Can be individually specified per library as well
   cutoff_search: false
   sonarr_path:
   plex_path:
-trakt:
-  client_id: ####################
-  client_secret: ####################
-  pin:
-  authorization:
-    # everything below is autofilled by the script
-    access_token:
-    token_type:
-    expires_in:
-    refresh_token:
-    scope: public
-    created_at:
 mal:
   client_id: ####################
   client_secret: ####################
@@ -207,3 +195,36 @@ mal:
     token_type:
     expires_in:
     refresh_token:
+radarr:                              # Can be individually specified per library as well
+  # url: http://192.168.1.1:7878
+  token: ################################
+  add_missing: false
+  add_existing: false
+  upgrade_existing: false
+  monitor_existing: false
+  root_folder_path: "/Movies"
+  monitor: true
+  availability: announced
+  quality_profile: HD-1080p
+  tag:
+  search: false
+  radarr_path:
+  plex_path:
+sonarr:                              # Can be individually specified per library as well
+  # url: http://192.168.1.1:8989
+  token: ################################
+  add_missing: false
+  add_existing: false
+  upgrade_existing: false
+  monitor_existing: false
+  root_folder_path: "/TV Shows"
+  monitor: all
+  quality_profile: HD-1080p
+  language_profile: English
+  series_type: standard
+  season_folder: true
+  tag:
+  search: false
+  cutoff_search: false
+  sonarr_path:
+  plex_path:

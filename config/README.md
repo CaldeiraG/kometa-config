@@ -1,18 +1,18 @@
 # Config
 
-Feel free removing any unwanted collections/overlays by simply deleting the file path from your config file or by deleting them individually inside each yml file. It goes without saying any collection can be tweaked to your liking, though I would refrain from editing anything unless you know what you're doing, PMM is very sensitive.
+Feel free removing any unwanted collections/overlays by simply deleting the file path from your config file or by deleting lines of code inside each yml file. It goes without saying any collection can be tweaked to your liking, though I would refrain from editing anything unless you know what you're doing, Yaml files are very pedantic of its syntax.
 
-What does the star icon next to the rating overlay on posters mean you might ask? well, they represent each service like Trakt, IMDb top rated lists:
+What does the star icon next to the rating overlay on posters mean you might ask? well, they represent each service like Letterboxd and IMDb's top rated chart lists:
 
 - Yellow star = **IMDb Top 250**
-
-- Red Star = **Trakt Top Rated**
 
 - Green Star = **Letterboxd Top 250**
 
 - Turquoise Star = **TMDb Top Rated**
 
 - Blue Star = **MyAnimeList Top Rated**
+
+- Red Star = **Trakt Top Rated**
 
 - Grey Star = **AniDB Top Rated**
 
@@ -175,8 +175,8 @@ What does the star icon next to the rating overlay on posters mean you might ask
 
 **Anime**
 
-![image search api](https://i.imgur.com/FmzDHkO.png)
+![image search api](https://i.imgur.com/kYIocyQ.png)
 
 **Movies**
 
-![image search api](https://i.imgur.com/xcq8HqX.png)
+![image search api](https://i.imgur.com/gxHQeiD.png)

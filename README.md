@@ -1,6 +1,6 @@
 # 🚀 Kometa Config (Formerly Plex Meta Manager)
 
-My Kometa config for automatically creating collections and overlays for Plex. These files were originally created using templates and has since then been rewritten/edited completely and updated regularly by me since 2021. As far as overlays go I have put an emphasis on providing useful info at a glance without going over the top, while having a very comprehensive yet not too overwhelming amount of collections.
+My Kometa config for automatically creating collections and overlays for Plex. These metadata files were originally created using example templates from the official repo. I've since completely rewritten and updated them regularly since 2021. There's collection for almost anything you can think of. The overlays are either fully made by or been modified by me to provide useful information at a glance without cluttering posters with too much information.
 
 ## ⚙️ Installation Guide (Docker Compose)
 
@@ -11,13 +11,13 @@ My Kometa config for automatically creating collections and overlays for Plex. T
 
 Before installation, you'll need API keys from these services for full functionality for the majority of lists and overlays:
 
-- [Trakt](https://metamanager.wiki/en/latest/config/trakt/)
 - [TMDb](https://metamanager.wiki/en/latest/config/tmdb/)
 - [MdbList](https://metamanager.wiki/en/latest/config/mdblist/)
 - [OMDb](https://metamanager.wiki/en/latest/config/omdb/)
-- [AniDB](https://metamanager.wiki/en/latest/config/anidb/)
 - [MyAnimeList](https://metamanager.wiki/en/latest/config/myanimelist/)
 - [Tautulli](https://metamanager.wiki/en/latest/config/tautulli/)
+- ~~[Trakt](https://metamanager.wiki/en/latest/config/trakt/)~~ (deprecated)
+- ~~[AniDB](https://metamanager.wiki/en/latest/config/anidb/)~~ (deprecated)
 
 ### Option 1: Docker Compose (Recommended)
 
@@ -129,15 +129,15 @@ Nightly: docker pull kometateam/kometa:nightly
 
 **Movies**
 
-![image search api](https://i.imgur.com/cTeNiMb.png)
+![image search api](https://i.imgur.com/V5UGyE5.png)
 
 **TV**
 
-![image search api](https://i.imgur.com/7cUfZ53.png)
+![image search api](https://i.imgur.com/qAkuL7e.png)
 
 **Remux**
 
-![image search api](https://i.imgur.com/lcFOxiG.png)
+![image search api](https://i.imgur.com/Ojwejbr.png)
 
 ## 📚 Documentation
 
