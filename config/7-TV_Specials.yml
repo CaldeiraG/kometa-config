@@ -114,7 +114,9 @@ collections:
     template: { name: Special Other }
     summary: The lengthiest shows on Plex.
     file_poster: config/posters/Longest.png
-    mdblist_list: https://mdblist.com/lists/andrewh4352/top-shows-long-running
+    plex_search:
+      all:
+        episode_count.gt: 100
   Novidades: # Released within last 2 months
     template: { name: Special Smart }
     file_poster: config/posters/Newly Released.png
